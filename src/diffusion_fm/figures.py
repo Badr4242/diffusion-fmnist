@@ -167,7 +167,7 @@ def fig_memorisation(cfg):
         axes[1, j].imshow(to01(xt[nn_idx[j]].numpy())[0], cmap="gray"); axes[1, j].axis("off")
         axes[0, j].set_title(f"d={nn_gen[order[j]]:.1f}", fontsize=8)
     axes[0, 0].text(-8, 14, "généré", rotation=90, va="center", fontsize=9)
-    axes[1, 0].text(-8, 14, "plus proche\nentraînement", rotation=90, va="center", fontsize=8)
+    axes[1, 0].text(-8, 14, "voisin", rotation=90, va="center", fontsize=9)
     fig.suptitle("Les 8 images générées les plus proches du jeu d'entraînement", fontsize=10)
     fig.savefig(f"{FIG}/09_memorisation_paires.png"); plt.close(fig)
 
