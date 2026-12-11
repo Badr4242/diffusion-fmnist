@@ -1,0 +1,10 @@
+# Données et modèles lourds : jamais dans Git
+data/raw/
+checkpoints/
+results/samples/
+*.pt
+*.npz
+*.npy
+__pycache__/
+.ipynb_checkpoints/
+.gradio/

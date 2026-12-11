@@ -1,0 +1,12 @@
+torch>=2.1
+numpy
+scipy
+pandas
+matplotlib
+pyyaml
+scikit-learn
+gradio>=4.0
+imageio
+nbformat
+nbconvert
+ipykernel
