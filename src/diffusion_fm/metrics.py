@@ -77,8 +77,13 @@ def features(net, x):
 def frechet(f1: np.ndarray, f2: np.ndarray) -> float:
     mu1, mu2 = f1.mean(0), f2.mean(0)
     s1, s2 = np.cov(f1, rowvar=False), np.cov(f2, rowvar=False)
-    covmean, _ = linalg.sqrtm(s1 @ s2, disp=False)
-    covmean = covmean.real
+    # petite régularisation : certaines dimensions (ReLU inactives) ont une variance nulle
+    off = np.eye(s1.shape[0]) * 1e-6
+    s1, s2 = s1 + off, s2 + off
+    covmean = linalg.sqrtm(s1 @ s2)
+    if isinstance(covmean, tuple):  # compatibilité anciennes versions de SciPy
+        covmean = covmean[0]
+    covmean = np.real(covmean)
     return float(((mu1 - mu2) ** 2).sum() + np.trace(s1 + s2 - 2 * covmean))
 
 
