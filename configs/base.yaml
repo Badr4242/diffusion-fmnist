@@ -1,0 +1,24 @@
+# Expérience principale : U-Net compact conditionnel, 5 classes, 20 000 images
+seed: 0
+data:
+  raw_dir: data/raw
+  classes: [0, 1, 7, 8, 9]        # T-shirt, Pantalon, Basket, Sac, Bottine
+  per_class_train: 4000           # 5 x 4000 = 20 000 images d'entraînement
+model:
+  base: 16                        # 0,55 M paramètres (choisi pour tenir sur CPU / petit GPU)
+  mults: [1, 2, 4]
+  emb_dim: 128
+diffusion:
+  T: 1000
+  schedule: cosine
+  p_uncond: 0.1                   # probabilité d'oublier la classe (guidance sans classifieur)
+train:
+  batch_size: 128
+  epochs: 20
+  lr: 0.0004
+  ema_decay: 0.999
+  num_threads: 2
+  out: checkpoints/unet_base.pt
+eval:
+  n_per_class: 100                # 500 images générées par configuration
+  seed: 123
