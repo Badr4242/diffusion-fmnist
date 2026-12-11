@@ -1,0 +1,31 @@
+{
+  "nn_dist_generated_median": 7.58512544631958,
+  "nn_dist_test_median": 7.095956802368164,
+  "frac_generated_closer_than_1pct_test": 0.0,
+  "classifier_test_accuracy": 0.9832000136375427,
+  "n_generated_per_config": 500
+}
+                       method  sampler  steps    w   nfe  sec_per_img  fid_fm  class_acc  diversity
+0   Vraies images (référence)        -      0  NaN     0     0.000000    7.23      0.990      0.983
+1     Baseline ACP-gaussienne        -      0  NaN     0     0.007112  178.12      0.936      0.716
+2                   Diffusion     ddpm     10  3.0    20     0.018220   50.06      1.000      0.616
+3                   Diffusion     ddpm     20  3.0    40     0.047700   37.31      1.000      0.648
+4                   Diffusion     ddpm     50  3.0   100     0.097240   32.34      0.996      0.699
+5                   Diffusion     ddpm    100  3.0   200     0.161130   29.62      1.000      0.705
+6                   Diffusion     ddpm   1000  3.0  2000     1.594850   28.42      0.998      0.741
+7                   Diffusion     ddim      5  3.0    10     0.008450   80.09      0.966      0.737
+8                   Diffusion     ddim     10  3.0    20     0.016660   43.23      0.988      0.767
+9                   Diffusion     ddim     20  3.0    40     0.033610   32.09      0.990      0.786
+10                  Diffusion     ddim     50  3.0   100     0.080040   26.48      0.990      0.796
+11                  Diffusion     ddim    100  3.0   200     0.166270   24.54      0.990      0.802
+12                  Diffusion  dpmpp2m      5  3.0    10     0.008200   61.92      0.960      0.897
+13                  Diffusion  dpmpp2m     10  3.0    20     0.016820   24.58      0.992      0.850
+14                  Diffusion  dpmpp2m     20  3.0    40     0.034420   24.54      0.990      0.818
+15                  Diffusion  dpmpp2m     50  3.0   100     0.086660   23.86      0.990      0.807
+     w  nfe  sec_per_img  fid_fm  class_acc  diversity
+0  0.0   50      0.03902  537.44      0.190      1.495
+1  1.0   50      0.03782  273.03      0.794      1.128
+2  2.0  100      0.07714   53.21      0.972      0.888
+3  3.0  100      0.08004   26.48      0.990      0.796
+4  5.0  100      0.07936   40.78      0.996      0.756
+5  7.0  100      0.07856   61.57      1.000      0.774

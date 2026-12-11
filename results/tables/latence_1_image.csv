@@ -1,0 +1,5 @@
+sampler,steps,latence_s_1_image
+dpmpp2m,10,0.049
+ddim,20,0.098
+ddim,50,0.206
+ddpm,1000,4.167

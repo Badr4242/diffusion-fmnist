@@ -1,0 +1,17 @@
+method,sampler,steps,w,nfe,sec_per_img,fid_fm,class_acc,diversity
+Vraies images (référence),-,0,,0,0.0,7.23,0.99,0.983
+Baseline ACP-gaussienne,-,0,,0,0.007112,178.12,0.936,0.716
+Diffusion,ddpm,10,3.0,20,0.01822,50.06,1.0,0.616
+Diffusion,ddpm,20,3.0,40,0.0477,37.31,1.0,0.648
+Diffusion,ddpm,50,3.0,100,0.09724,32.34,0.996,0.699
+Diffusion,ddpm,100,3.0,200,0.16113,29.62,1.0,0.705
+Diffusion,ddpm,1000,3.0,2000,1.59485,28.42,0.998,0.741
+Diffusion,ddim,5,3.0,10,0.00845,80.09,0.966,0.737
+Diffusion,ddim,10,3.0,20,0.01666,43.23,0.988,0.767
+Diffusion,ddim,20,3.0,40,0.03361,32.09,0.99,0.786
+Diffusion,ddim,50,3.0,100,0.08004,26.48,0.99,0.796
+Diffusion,ddim,100,3.0,200,0.16627,24.54,0.99,0.802
+Diffusion,dpmpp2m,5,3.0,10,0.0082,61.92,0.96,0.897
+Diffusion,dpmpp2m,10,3.0,20,0.01682,24.58,0.992,0.85
+Diffusion,dpmpp2m,20,3.0,40,0.03442,24.54,0.99,0.818
+Diffusion,dpmpp2m,50,3.0,100,0.08666,23.86,0.99,0.807

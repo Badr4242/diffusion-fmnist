@@ -1,0 +1,22 @@
+20000 images, 548,273 paramètres, 20 époques, appareil=cpu
+époque 01  perte=0.5213  temps=0.8 min
+époque 02  perte=0.1326  temps=1.6 min
+époque 03  perte=0.1093  temps=2.6 min
+époque 04  perte=0.1008  temps=3.5 min
+époque 05  perte=0.0951  temps=4.5 min
+époque 06  perte=0.0930  temps=5.4 min
+époque 07  perte=0.0883  temps=6.4 min
+époque 08  perte=0.0876  temps=7.4 min
+époque 09  perte=0.0838  temps=8.4 min
+époque 10  perte=0.0843  temps=9.4 min
+époque 11  perte=0.0824  temps=10.4 min
+époque 12  perte=0.0808  temps=11.3 min
+époque 13  perte=0.0820  temps=12.2 min
+époque 14  perte=0.0806  temps=13.1 min
+époque 15  perte=0.0803  temps=14.0 min
+époque 16  perte=0.0791  temps=14.9 min
+époque 17  perte=0.0792  temps=15.9 min
+époque 18  perte=0.0782  temps=16.9 min
+époque 19  perte=0.0797  temps=18.0 min
+époque 20  perte=0.0785  temps=19.0 min
+Terminé : checkpoints/unet_base.pt

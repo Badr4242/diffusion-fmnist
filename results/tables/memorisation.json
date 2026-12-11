@@ -1,0 +1,7 @@
+{
+  "nn_dist_generated_median": 7.58512544631958,
+  "nn_dist_test_median": 7.095956802368164,
+  "frac_generated_closer_than_1pct_test": 0.0,
+  "classifier_test_accuracy": 0.9832000136375427,
+  "n_generated_per_config": 500
+}
