@@ -29,7 +29,7 @@ qualité et la diversité baissent. Aucun signe de recopie des images d'entraîn
 ## Installation
 
 ```bash
-git clone https://github.com/<votre-compte>/diffusion-fmnist.git
+git clone https://github.com/Badr4242/diffusion-fmnist.git
 cd diffusion-fmnist
 pip install -r requirements.txt
 python data/download.py            # ≈ 30 Mo dans data/raw/

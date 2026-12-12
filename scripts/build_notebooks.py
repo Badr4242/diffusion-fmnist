@@ -5,7 +5,7 @@ SETUP = '''# Préparation (fonctionne en local, sur Colab et sur Kaggle)
 import os, sys
 if "google.colab" in sys.modules or os.path.exists("/kaggle"):
     if not os.path.exists("diffusion-fmnist"):
-        !git clone https://github.com/<votre-compte>/diffusion-fmnist.git
+        !git clone https://github.com/Badr4242/diffusion-fmnist.git
     %cd diffusion-fmnist
     !pip install -q -r requirements.txt
 elif os.path.basename(os.getcwd()) == "notebooks":
