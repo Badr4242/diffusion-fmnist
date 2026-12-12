@@ -85,7 +85,7 @@ const content = [
   new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 300 },
     children: [new TextRun({ text: "Un U-Net compact sur Fashion-MNIST, de 1 000 à 10 pas d’échantillonnage", size: 26, color: "444444" })] }),
   new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 400 },
-    children: [new TextRun({ text: "Équipe : [noms des membres] — Encadrant : [nom] — Décembre 2026", size: 20, color: "666666" })] }),
+    children: [new TextRun({ text: "Réalisé par Badr Boulaid et Ilyass Kabbouri — Décembre 2026", size: 20, color: "666666" })] }),
 
   new Paragraph({ shading: { fill: "F1F5FA", type: ShadingType.CLEAR, color: "auto" }, spacing: { after: 60 },
     border: { left: { style: BorderStyle.SINGLE, size: 18, color: "1F3B5C", space: 8 } },
@@ -180,7 +180,7 @@ const content = [
 ];
 
 const doc = new Document({
-  creator: "Équipe Projet 4", title: "Comprendre et accélérer la diffusion",
+  creator: "Badr Boulaid, Ilyass Kabbouri", title: "Comprendre et accélérer la diffusion",
   styles: {
     default: { document: { run: { font: FONT, size: 22 } } },
     paragraphStyles: [
