@@ -73,14 +73,17 @@ Les checkpoints (`checkpoints/`) et les échantillons bruts (`results/samples/`)
 * **Vitesse** : ms par image et nombre d'évaluations du réseau (NFE).
 * **Mémorisation** : distance de chaque image générée à son plus proche voisin d'entraînement.
 
-## Répartition du travail (à compléter par l'équipe)
+## Répartition du travail
 
-| Membre | Tâches principales |
+Projet réalisé par **Badr Boulaid** et **Ilyass Kabbouri**. Toutes les étapes ont été menées en commun.
+
+| Tâche | Réalisé par |
 |---|---|
-| … | Données, baseline, notebook 01–02 |
-| … | Modèle, entraînement, notebook 03 |
-| … | Échantillonneurs, évaluation, notebook 04 |
-| … | Démo, rapport, docs |
+| Données et baseline ACP (notebooks 01–02) | Badr Boulaid et Ilyass Kabbouri |
+| Modèle U-Net et entraînement (notebook 03) | Badr Boulaid et Ilyass Kabbouri |
+| Échantillonneurs, guidance et évaluation (notebook 04) | Badr Boulaid et Ilyass Kabbouri |
+| Démo interactive et vidéo (notebook 05) | Badr Boulaid et Ilyass Kabbouri |
+| Rapport, documentation et soutenance | Badr Boulaid et Ilyass Kabbouri |<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a25ddd70-5f1e-492c-8723-307127aef936" />
 
 ## Références
 
